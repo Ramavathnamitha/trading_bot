@@ -1,0 +1,6 @@
+2026-04-15 10:01:03,991 - INFO - Placing order: BTCUSDT BUY MARKET 0.001 None
+2026-04-15 10:01:03,991 - ERROR - Error placing order: API Secret required for private endpoints
+2026-04-15 10:02:42,967 - INFO - Placing order: BTCUSDT BUY MARKET 0.001 None
+2026-04-15 10:02:42,967 - ERROR - Error placing order: API Secret required for private endpoints
+2026-04-15 10:06:51,203 - INFO - Placing order: BTCUSDT BUY MARKET 0.001 None
+2026-04-15 10:06:52,647 - ERROR - Error placing order: APIError(code=-2014): API-key format invalid.
